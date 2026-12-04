@@ -1,0 +1,8 @@
+{
+  "upstream": "https://github.com/kaomei/stickman-video-director.git",
+  "revision": "c39778a8cb77a30fe83b57db23711d1ba4850ab8",
+  "skill": "skills/directing-stickman-videos",
+  "remotion": "4.0.541",
+  "node_major": 22,
+  "python_min": "3.10"
+}

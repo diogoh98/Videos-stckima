@@ -1,0 +1,1552 @@
+[
+  {
+    "start": 0,
+    "kind": "hero",
+    "state": 0,
+    "actor": 6,
+    "title": "Lucas, 23 anos",
+    "direction": "Apresentar Lucas acordado e identificado ao lado do seu caderno.",
+    "word": 0,
+    "speech": "Lucas tem vinte e três anos."
+  },
+  {
+    "start": 68,
+    "kind": "hero",
+    "state": 0,
+    "actor": 23,
+    "title": "O dia inteiro",
+    "direction": "Aproximar o título do relógio de pulso que Lucas consulta.",
+    "word": 6,
+    "speech": "Trabalha o dia inteiro."
+  },
+  {
+    "start": 125,
+    "kind": "hero",
+    "state": 0,
+    "actor": 9,
+    "title": "Do outro lado da tela",
+    "direction": "Trocar a mesa de trabalho pelo telefone na mão no início da fala sobre o celular.",
+    "word": 10,
+    "speech": "Mas, quando abre o celular, parece que todo mundo já chegou lá."
+  },
+  {
+    "start": 245,
+    "kind": "hero",
+    "state": 1,
+    "actor": 25,
+    "title": "A dúvida de Lucas",
+    "direction": "Isolar a reação de Lucas após a comparação.",
+    "word": 22,
+    "speech": "Menos ele."
+  },
+  {
+    "start": 279,
+    "kind": "post",
+    "state": 1,
+    "actor": 9,
+    "title": "A vida dos outros",
+    "direction": "Ampliar o post do novo emprego ao lado do olhar de Lucas, com o título na própria publicação.",
+    "word": 24,
+    "speech": "Um antigo colega conseguiu um emprego melhor."
+  },
+  {
+    "start": 354,
+    "kind": "post",
+    "state": 2,
+    "actor": 9,
+    "title": "A vida dos outros",
+    "direction": "Substituir o emprego por uma janela de avião e uma passagem ilustrada.",
+    "word": 31,
+    "speech": "Outro está viajando."
+  },
+  {
+    "start": 401,
+    "kind": "post",
+    "state": 3,
+    "actor": 9,
+    "title": "A vida dos outros",
+    "direction": "Mostrar a chave do apartamento e a fachada na terceira publicação.",
+    "word": 34,
+    "speech": "Um terceiro aparece entregando a chave do primeiro apartamento."
+  },
+  {
+    "start": 509,
+    "kind": "room",
+    "state": 0,
+    "actor": 0,
+    "title": "O quarto de Lucas",
+    "direction": "Cortar da fachada publicada para o interior do quarto habitual.",
+    "word": 43,
+    "speech": "Lucas olha para o próprio quarto."
+  },
+  {
+    "start": 580,
+    "kind": "room",
+    "state": 1,
+    "actor": 0,
+    "title": "O quarto de Lucas",
+    "direction": "Revelar a mochila caída junto à cama.",
+    "word": 49,
+    "speech": "A mochila está no chão."
+  },
+  {
+    "start": 619,
+    "kind": "room",
+    "state": 2,
+    "actor": 0,
+    "title": "O quarto de Lucas",
+    "direction": "Vestir o encosto da cadeira com a camisa de amanhã.",
+    "word": 54,
+    "speech": "A roupa de amanhã está pendurada na cadeira."
+  },
+  {
+    "start": 697,
+    "kind": "room",
+    "state": 3,
+    "actor": 0,
+    "title": "O quarto de Lucas",
+    "direction": "Destacar o despertador armado no criado-mudo.",
+    "word": 62,
+    "speech": "E o despertador já está programado para começar tudo de novo."
+  },
+  {
+    "start": 790,
+    "kind": "post",
+    "state": 6,
+    "actor": 25,
+    "title": "Mais uma publicação",
+    "direction": "Passar pelas fotos já vistas enquanto Lucas segura o aparelho.",
+    "word": 73,
+    "speech": "Ele continua passando as publicações."
+  },
+  {
+    "start": 869,
+    "kind": "hero",
+    "state": 1,
+    "actor": 25,
+    "title": "Todo mundo avançando…",
+    "direction": "Ligar a nuvem de comparação desenhada à pergunta.",
+    "word": 78,
+    "speech": "Até que pensa: “Como pode todo mundo estar avançando…"
+  },
+  {
+    "start": 990,
+    "kind": "hero",
+    "state": 1,
+    "actor": 9,
+    "title": "A sensação de atraso",
+    "direction": "Mudar a reação e reter o olhar sobre o telefone.",
+    "word": 87,
+    "speech": "e eu continuar aqui?”"
+  },
+  {
+    "start": 1047,
+    "kind": "hero",
+    "state": 0,
+    "actor": 29,
+    "title": "Naquela noite",
+    "direction": "Apresentar a mesa e o caderno antes da escrita.",
+    "word": 91,
+    "speech": "Naquela noite, decidiu começar a estudar."
+  },
+  {
+    "start": 1126,
+    "kind": "page",
+    "state": 0,
+    "actor": 0,
+    "title": "Primeira noite",
+    "direction": "Abrir uma folha pautada ainda vazia.",
+    "word": 97,
+    "speech": "Abriu o caderno,"
+  },
+  {
+    "start": 1160,
+    "kind": "page",
+    "state": 1,
+    "actor": 0,
+    "title": "Primeira noite",
+    "direction": "Introduzir a caneta na folha.",
+    "word": 100,
+    "speech": "pegou uma caneta e escreveu:"
+  },
+  {
+    "start": 1232,
+    "kind": "page",
+    "state": 2,
+    "actor": 0,
+    "title": "Primeira noite",
+    "direction": "Escrever a pergunta na própria linha.",
+    "word": 105,
+    "speech": "“Por onde eu começo?”"
+  },
+  {
+    "start": 1295,
+    "kind": "page",
+    "state": 3,
+    "actor": 29,
+    "title": "Primeira noite",
+    "direction": "Sustentar a pergunta sozinha ao lado da reação de espera.",
+    "word": 109,
+    "speech": "Ficou olhando para a pergunta."
+  },
+  {
+    "start": 1346,
+    "kind": "message",
+    "state": 0,
+    "actor": 16,
+    "title": "Uma interrupção",
+    "direction": "Introduzir o aviso de mensagem junto à mesa com dois pulsos curtos.",
+    "word": 114,
+    "speech": "O celular vibrou."
+  },
+  {
+    "start": 1393,
+    "kind": "message",
+    "state": 1,
+    "actor": 8,
+    "title": "Uma interrupção",
+    "direction": "Ampliar a conversa recebida junto da pose com o aparelho na mão.",
+    "word": 117,
+    "speech": "Ele pegou o aparelho para conferir uma mensagem."
+  },
+  {
+    "start": 1462,
+    "kind": "clock",
+    "state": 0,
+    "actor": 0,
+    "title": "Quase uma hora",
+    "direction": "Avançar o ponteiro do relógio ao lado da pergunta ainda sem resposta.",
+    "word": 125,
+    "speech": "Quando voltou a olhar para o relógio, quase uma hora tinha passado."
+  },
+  {
+    "start": 1580,
+    "kind": "page",
+    "state": 2,
+    "actor": 0,
+    "title": "Quase uma hora depois",
+    "direction": "Voltar à mesma linha na página vazia.",
+    "word": 137,
+    "speech": "A pergunta continuava sozinha na página."
+  },
+  {
+    "start": 1655,
+    "kind": "hero",
+    "state": 1,
+    "actor": 24,
+    "title": "Na manhã seguinte",
+    "direction": "Levar a bolsa e a postura cansada para a transição ao trabalho.",
+    "word": 143,
+    "speech": "Na manhã seguinte, Lucas levou aquela sensação para o trabalho."
+  },
+  {
+    "start": 1756,
+    "kind": "hero",
+    "state": 0,
+    "actor": 23,
+    "title": "As mesmas tarefas",
+    "direction": "Mostrar Lucas ao computador consultando o pulso.",
+    "word": 153,
+    "speech": "Enquanto fazia as mesmas tarefas de sempre,"
+  },
+  {
+    "start": 1823,
+    "kind": "montage",
+    "state": 0,
+    "actor": 12,
+    "title": "O que voltou à cabeça",
+    "direction": "Passar da mesa para a lembrança, mantendo Lucas na composição.",
+    "word": 160,
+    "speech": "lembrava das coisas que tinha visto."
+  },
+  {
+    "start": 1888,
+    "kind": "montage",
+    "state": 1,
+    "actor": 0,
+    "title": "Três lembranças",
+    "direction": "Trazer de volta a publicação do emprego.",
+    "word": 166,
+    "speech": "O emprego do colega."
+  },
+  {
+    "start": 1930,
+    "kind": "montage",
+    "state": 2,
+    "actor": 0,
+    "title": "Três lembranças",
+    "direction": "Somar a passagem de outro autor ao emprego.",
+    "word": 170,
+    "speech": "A viagem do conhecido."
+  },
+  {
+    "start": 1977,
+    "kind": "montage",
+    "state": 3,
+    "actor": 0,
+    "title": "Três lembranças",
+    "direction": "Completar a fileira com a terceira autoria e a chave.",
+    "word": 174,
+    "speech": "O apartamento de alguém que ele mal acompanhava."
+  },
+  {
+    "start": 2053,
+    "kind": "montage",
+    "state": 4,
+    "actor": 12,
+    "title": "Uma pessoa só?",
+    "direction": "Empilhar as três fotos no mesmo contorno para representar a fusão mental.",
+    "word": 182,
+    "speech": "Na cabeça dele, tudo aquilo começava a formar uma única pessoa."
+  },
+  {
+    "start": 2173,
+    "kind": "fantasy",
+    "state": 0,
+    "actor": 12,
+    "title": "Na cabeça de Lucas",
+    "direction": "Fazer os atributos imaginados convergirem em Lucas pensativo.",
+    "word": 193,
+    "speech": "Uma pessoa da idade dele,"
+  },
+  {
+    "start": 2219,
+    "kind": "fantasy",
+    "state": 1,
+    "actor": 12,
+    "title": "Na cabeça de Lucas",
+    "direction": "Acrescentar dinheiro à pessoa imaginada.",
+    "word": 198,
+    "speech": "com dinheiro,"
+  },
+  {
+    "start": 2246,
+    "kind": "fantasy",
+    "state": 2,
+    "actor": 12,
+    "title": "Na cabeça de Lucas",
+    "direction": "Acrescentar tempo livre sem trocar de pessoa.",
+    "word": 200,
+    "speech": "tempo livre,"
+  },
+  {
+    "start": 2272,
+    "kind": "fantasy",
+    "state": 3,
+    "actor": 12,
+    "title": "Na cabeça de Lucas",
+    "direction": "Completar a mistura com carreira e vida interessante.",
+    "word": 202,
+    "speech": "uma carreira encaminhada e uma vida interessante."
+  },
+  {
+    "start": 2360,
+    "kind": "montage",
+    "state": 5,
+    "actor": 0,
+    "title": "Pessoas diferentes",
+    "direction": "Separar as três publicações e distinguir os autores.",
+    "word": 209,
+    "speech": "Só que aquelas conquistas pertenciam a pessoas diferentes."
+  },
+  {
+    "start": 2462,
+    "kind": "montage",
+    "state": 4,
+    "actor": 12,
+    "title": "Um concorrente impossível",
+    "direction": "Sobrepor os recortes em um único rival imaginado.",
+    "word": 217,
+    "speech": "Lucas tinha juntado os melhores momentos de várias vidas e criado um concorrente impossível de acompanhar."
+  },
+  {
+    "start": 2650,
+    "kind": "room",
+    "state": 3,
+    "actor": 0,
+    "title": "O dia inteiro",
+    "direction": "Retomar o cenário concreto e reconhecível de Lucas.",
+    "word": 233,
+    "speech": "Enquanto isso, conhecia todos os detalhes da própria rotina."
+  },
+  {
+    "start": 2749,
+    "kind": "ledger",
+    "state": 0,
+    "actor": 0,
+    "title": "A rotina de Lucas",
+    "direction": "Mostrar um extrato e contas no papel, sem inventar valores.",
+    "word": 242,
+    "speech": "Sabia quanto tinha na conta."
+  },
+  {
+    "start": 2801,
+    "kind": "ledger",
+    "state": 1,
+    "actor": 0,
+    "title": "A rotina de Lucas",
+    "direction": "Acrescentar uma folha de tentativa interrompida.",
+    "word": 247,
+    "speech": "Lembrava das tentativas abandonadas."
+  },
+  {
+    "start": 2849,
+    "kind": "hero",
+    "state": 0,
+    "actor": 11,
+    "title": "Depois do expediente",
+    "direction": "Manter a pose exausta, dar escala à mesa e ao rosto.",
+    "word": 251,
+    "speech": "Sentia o cansaço depois do expediente."
+  },
+  {
+    "start": 2947,
+    "kind": "post",
+    "state": 6,
+    "actor": 9,
+    "title": "Um recorte",
+    "direction": "Mostrar a seleção de fotografias no campo de visão de Lucas.",
+    "word": 257,
+    "speech": "Dos outros, recebia imagens escolhidas."
+  },
+  {
+    "start": 3027,
+    "kind": "room",
+    "state": 3,
+    "actor": 0,
+    "title": "Um dia inteiro",
+    "direction": "Contrapor os recortes ao quarto completo.",
+    "word": 262,
+    "speech": "De si mesmo, acompanhava o dia inteiro."
+  },
+  {
+    "start": 3107,
+    "kind": "montage",
+    "state": 4,
+    "actor": 25,
+    "title": "Uma medida injusta",
+    "direction": "Contrapor Lucas às publicações compactadas em uma referência impossível.",
+    "word": 269,
+    "speech": "Ainda assim, usava aquelas imagens para medir o próprio progresso."
+  },
+  {
+    "start": 3221,
+    "kind": "hero",
+    "state": 0,
+    "actor": 18,
+    "title": "Segunda noite",
+    "direction": "Apresentar a nova lista na mão de Lucas.",
+    "word": 279,
+    "speech": "Na segunda noite, Lucas resolveu se organizar de verdade."
+  },
+  {
+    "start": 3329,
+    "kind": "goals",
+    "state": 0,
+    "actor": 0,
+    "title": "Metas",
+    "direction": "Passar para a folha ainda sem itens.",
+    "word": 288,
+    "speech": "Escreveu uma lista."
+  },
+  {
+    "start": 3368,
+    "kind": "goals",
+    "state": 1,
+    "actor": 0,
+    "title": "Metas",
+    "direction": "Escrever estudar todos os dias.",
+    "word": 291,
+    "speech": "Estudar todos os dias."
+  },
+  {
+    "start": 3421,
+    "kind": "goals",
+    "state": 2,
+    "actor": 0,
+    "title": "Metas",
+    "direction": "Acrescentar uma habilidade nova.",
+    "word": 295,
+    "speech": "Aprender uma habilidade nova."
+  },
+  {
+    "start": 3472,
+    "kind": "goals",
+    "state": 3,
+    "actor": 0,
+    "title": "Metas",
+    "direction": "Acrescentar o currículo na terceira linha.",
+    "word": 299,
+    "speech": "Melhorar o currículo."
+  },
+  {
+    "start": 3511,
+    "kind": "goals",
+    "state": 4,
+    "actor": 0,
+    "title": "Metas",
+    "direction": "Acrescentar os exercícios.",
+    "word": 302,
+    "speech": "Fazer exercícios."
+  },
+  {
+    "start": 3553,
+    "kind": "goals",
+    "state": 5,
+    "actor": 0,
+    "title": "Metas",
+    "direction": "Acrescentar guardar dinheiro.",
+    "word": 304,
+    "speech": "Guardar dinheiro."
+  },
+  {
+    "start": 3590,
+    "kind": "goals",
+    "state": 6,
+    "actor": 0,
+    "title": "Metas",
+    "direction": "Completar a lista com o sono.",
+    "word": 306,
+    "speech": "Dormir mais cedo."
+  },
+  {
+    "start": 3629,
+    "kind": "goals",
+    "state": 7,
+    "actor": 0,
+    "title": "Metas",
+    "direction": "Manter todas as metas legíveis e enquadrar a folha como fotografia.",
+    "word": 309,
+    "speech": "A lista ficou bonita. Até deu vontade de fotografar."
+  },
+  {
+    "start": 3752,
+    "kind": "browser",
+    "state": 0,
+    "actor": 0,
+    "title": "Escolher um curso",
+    "direction": "Abrir a pesquisa na tela do notebook desenhado.",
+    "word": 318,
+    "speech": "Depois, abriu o computador para escolher um curso."
+  },
+  {
+    "start": 3856,
+    "kind": "browser",
+    "state": 1,
+    "actor": 0,
+    "title": "Escolher um curso",
+    "direction": "Abrir a primeira indicação no navegador.",
+    "word": 326,
+    "speech": "Encontrou uma indicação."
+  },
+  {
+    "start": 3913,
+    "kind": "browser",
+    "state": 2,
+    "actor": 0,
+    "title": "Escolher um curso",
+    "direction": "Acrescentar a segunda opção mantendo a anterior visível.",
+    "word": 329,
+    "speech": "Em seguida, outra que parecia melhor."
+  },
+  {
+    "start": 3997,
+    "kind": "browser",
+    "state": 3,
+    "actor": 0,
+    "title": "Escolher um curso",
+    "direction": "Abrir o primeiro vídeo com a orientação para começar.",
+    "word": 335,
+    "speech": "Um vídeo explicava qual caminho seguir."
+  },
+  {
+    "start": 4066,
+    "kind": "browser",
+    "state": 4,
+    "actor": 0,
+    "title": "Escolher um curso",
+    "direction": "Trocar para um vídeo cuja orientação contradiz o primeiro.",
+    "word": 341,
+    "speech": "O próximo dizia que aquele caminho já estava ultrapassado."
+  },
+  {
+    "start": 4160,
+    "kind": "browser",
+    "state": 5,
+    "actor": 0,
+    "title": "Escolher um curso",
+    "direction": "Acrescentar uma aba à fileira.",
+    "word": 350,
+    "speech": "Lucas abriu mais uma aba."
+  },
+  {
+    "start": 4231,
+    "kind": "browser",
+    "state": 6,
+    "actor": 0,
+    "title": "Escolher um curso",
+    "direction": "Acrescentar a próxima aba e reduzir o espaço disponível.",
+    "word": 355,
+    "speech": "E mais outra."
+  },
+  {
+    "start": 4266,
+    "kind": "browser",
+    "state": 7,
+    "actor": 0,
+    "title": "A noite passou",
+    "direction": "Manter a pilha de abas e mostrar a hora tardia na barra de pesquisa.",
+    "word": 358,
+    "speech": "Quando percebeu, tinha passado a noite pesquisando como começar."
+  },
+  {
+    "start": 4387,
+    "kind": "exercise",
+    "state": 0,
+    "actor": 0,
+    "title": "Exercício 01",
+    "direction": "Contrapor a tela cheia à folha de resposta intacta.",
+    "word": 367,
+    "speech": "O caderno continuava sem exercício resolvido."
+  },
+  {
+    "start": 4481,
+    "kind": "browser",
+    "state": 8,
+    "actor": 2,
+    "title": "Comparando opções",
+    "direction": "Ligar a reação de indecisão ao comparativo de cursos aberto.",
+    "word": 373,
+    "speech": "Aquilo parecia esforço. Ele estava procurando, comparando e tentando fazer uma boa escolha."
+  },
+  {
+    "start": 4664,
+    "kind": "browser",
+    "state": 9,
+    "actor": 2,
+    "title": "De aba em aba",
+    "direction": "Cobrir o início do exercício com mais uma indicação.",
+    "word": 386,
+    "speech": "Mas cada nova opção também oferecia uma maneira de adiar a primeira tentativa."
+  },
+  {
+    "start": 4814,
+    "kind": "browser",
+    "state": 8,
+    "actor": 2,
+    "title": "Antes da primeira tentativa",
+    "direction": "Segurar a postura contemplativa diante do caderno.",
+    "word": 399,
+    "speech": "Enquanto pesquisava, ainda podia imaginar que seria bom naquilo."
+  },
+  {
+    "start": 4936,
+    "kind": "exercise",
+    "state": 1,
+    "actor": 21,
+    "title": "A primeira tentativa",
+    "direction": "Colocar o problema ainda por resolver diante da expressão de dúvida.",
+    "word": 408,
+    "speech": "Começar significava descobrir suas dificuldades. E Lucas já se sentia atrasado demais para ter dificuldades."
+  },
+  {
+    "start": 5144,
+    "kind": "goals",
+    "state": 6,
+    "actor": 0,
+    "title": "A mesma lista",
+    "direction": "Retomar exatamente as seis linhas da segunda noite.",
+    "word": 423,
+    "speech": "Na terceira noite, ele abriu a mesma lista. Leu tudo de novo."
+  },
+  {
+    "start": 5287,
+    "kind": "calendar",
+    "state": 11,
+    "actor": 17,
+    "title": "Uma janela antes de dormir",
+    "direction": "Trocar a lista pela postura cansada e pelo caderno na mesa.",
+    "word": 435,
+    "speech": "Teria pouco tempo antes de dormir. Estava cansado e precisava acordar cedo."
+  },
+  {
+    "start": 5431,
+    "kind": "goals",
+    "state": 8,
+    "actor": 0,
+    "title": "Uma coisa hoje",
+    "direction": "Rebaixar as demais metas e assinalar estudar.",
+    "word": 447,
+    "speech": "Escolheu uma coisa."
+  },
+  {
+    "start": 5489,
+    "kind": "browser",
+    "state": 10,
+    "actor": 19,
+    "title": "Uma aula curta",
+    "direction": "Destacar apenas uma aula junto da pose que assiste.",
+    "word": 450,
+    "speech": "Uma aula curta."
+  },
+  {
+    "start": 5534,
+    "kind": "exercise",
+    "state": 1,
+    "actor": 0,
+    "title": "Exercício 01",
+    "direction": "Apresentar o enunciado que ele tentará em seguida.",
+    "word": 453,
+    "speech": "Depois dela, tentaria resolver um exercício."
+  },
+  {
+    "start": 5628,
+    "kind": "charge",
+    "state": 0,
+    "actor": 0,
+    "title": "Longe da mesa",
+    "direction": "Mostrar o telefone conectado à tomada em uma prateleira distante do caderno.",
+    "word": 459,
+    "speech": "Deixou o celular carregando longe da mesa e começou."
+  },
+  {
+    "start": 5732,
+    "kind": "browser",
+    "state": 11,
+    "actor": 19,
+    "title": "Voltar ao trecho",
+    "direction": "Fazer o marcador da aula voltar duas vezes na barra.",
+    "word": 468,
+    "speech": "Nos primeiros minutos, precisou voltar o vídeo duas vezes."
+  },
+  {
+    "start": 5834,
+    "kind": "page",
+    "state": 4,
+    "actor": 20,
+    "title": "Vocabulário da aula",
+    "direction": "Escrever uma palavra nova na folha.",
+    "word": 477,
+    "speech": "Anotou uma palavra que não conhecia."
+  },
+  {
+    "start": 5898,
+    "kind": "exercise",
+    "state": 2,
+    "actor": 0,
+    "title": "Exercício 01",
+    "direction": "Escrever a primeira tentativa no caderno.",
+    "word": 483,
+    "speech": "Tentou fazer o exercício."
+  },
+  {
+    "start": 5956,
+    "kind": "exercise",
+    "state": 3,
+    "actor": 0,
+    "title": "Exercício 01",
+    "direction": "Marcar o erro de distribuição no ponto exato da conta.",
+    "word": 487,
+    "speech": "Errou."
+  },
+  {
+    "start": 5995,
+    "kind": "exercise",
+    "state": 4,
+    "actor": 0,
+    "title": "Conferindo a explicação",
+    "direction": "Desenhar as duas ligações do fator aos termos e apontar o segundo termo.",
+    "word": 488,
+    "speech": "Olhou a explicação e percebeu onde tinha se confundido."
+  },
+  {
+    "start": 6095,
+    "kind": "exercise",
+    "state": 5,
+    "actor": 0,
+    "title": "Segunda tentativa",
+    "direction": "Substituir a linha incorreta pela distribuição correta.",
+    "word": 497,
+    "speech": "Tentou novamente."
+  },
+  {
+    "start": 6134,
+    "kind": "exercise",
+    "state": 6,
+    "actor": 0,
+    "title": "Segunda tentativa",
+    "direction": "Completar a conta com a solução e o visto.",
+    "word": 499,
+    "speech": "Dessa vez, conseguiu terminar."
+  },
+  {
+    "start": 6194,
+    "kind": "exercise",
+    "state": 7,
+    "actor": 0,
+    "title": "A página de Lucas",
+    "direction": "Reunir as duas tentativas no mesmo papel.",
+    "word": 503,
+    "speech": "A página ficou cheia de rabiscos."
+  },
+  {
+    "start": 6259,
+    "kind": "exercise",
+    "state": 8,
+    "actor": 0,
+    "title": "A página de Lucas",
+    "direction": "Riscar a primeira conta preservando a correção logo abaixo.",
+    "word": 509,
+    "speech": "Uma conta foi riscada."
+  },
+  {
+    "start": 6307,
+    "kind": "exercise",
+    "state": 9,
+    "actor": 0,
+    "title": "A página de Lucas",
+    "direction": "Circular a dúvida marginal sem cobrir a solução.",
+    "word": 513,
+    "speech": "Havia uma pergunta circulada no canto."
+  },
+  {
+    "start": 6385,
+    "kind": "exercise",
+    "state": 9,
+    "actor": 29,
+    "title": "O que ficou no papel",
+    "direction": "Trazer o olhar de Lucas para a folha marcada.",
+    "word": 519,
+    "speech": "Lucas passou alguns segundos olhando para aquilo."
+  },
+  {
+    "start": 6476,
+    "kind": "exercise",
+    "state": 9,
+    "actor": 4,
+    "title": "Algo concreto",
+    "direction": "Mudar a reação de análise para satisfação.",
+    "word": 526,
+    "speech": "Finalmente tinha alguma coisa concreta para observar."
+  },
+  {
+    "start": 6575,
+    "kind": "exercise",
+    "state": 10,
+    "actor": 0,
+    "title": "O que Lucas entendeu",
+    "direction": "Destacar a linha corrigida.",
+    "word": 533,
+    "speech": "Agora sabia o que tinha entendido."
+  },
+  {
+    "start": 6635,
+    "kind": "exercise",
+    "state": 11,
+    "actor": 0,
+    "title": "O erro identificado",
+    "direction": "Levar o destaque de volta à primeira tentativa.",
+    "word": 539,
+    "speech": "Sabia onde tinha errado."
+  },
+  {
+    "start": 6688,
+    "kind": "exercise",
+    "state": 12,
+    "actor": 0,
+    "title": "Para a próxima aula",
+    "direction": "Destacar a pergunta escrita na margem.",
+    "word": 543,
+    "speech": "E sabia qual dúvida levaria para a próxima aula."
+  },
+  {
+    "start": 6780,
+    "kind": "page",
+    "state": 5,
+    "actor": 30,
+    "title": "Última linha",
+    "direction": "Abrir espaço na mesma página para um lembrete.",
+    "word": 552,
+    "speech": "Antes de fechar o caderno, escreveu uma frase pequena:"
+  },
+  {
+    "start": 6888,
+    "kind": "page",
+    "state": 6,
+    "actor": 30,
+    "title": "Última linha",
+    "direction": "Escrever o bilhete e marcar o ponto da retomada.",
+    "word": 561,
+    "speech": "“Amanhã, continuar daqui.”"
+  },
+  {
+    "start": 6977,
+    "kind": "calendar",
+    "state": 1,
+    "actor": 0,
+    "title": "Noites de estudo",
+    "direction": "Marcar as primeiras noites de estudo num calendário.",
+    "word": 564,
+    "speech": "Durante alguns dias, ele conseguiu repetir."
+  },
+  {
+    "start": 7064,
+    "kind": "hero",
+    "state": 0,
+    "actor": 5,
+    "title": "Depois do trabalho",
+    "direction": "Mostrar a chegada pela porta com a bolsa.",
+    "word": 570,
+    "speech": "Chegava em casa, resolvia o que precisava"
+  },
+  {
+    "start": 7129,
+    "kind": "calendar",
+    "state": 2,
+    "actor": 6,
+    "title": "Noites de estudo",
+    "direction": "Associar a janela de estudo a Lucas com o caderno.",
+    "word": 577,
+    "speech": "e reservava um tempo para estudar."
+  },
+  {
+    "start": 7213,
+    "kind": "exercise",
+    "state": 6,
+    "actor": 4,
+    "title": "Uma noite que rendeu",
+    "direction": "Mostrar uma solução inteira e a reação de satisfação.",
+    "word": 583,
+    "speech": "Em algumas noites, avançava bastante."
+  },
+  {
+    "start": 7280,
+    "kind": "exercise",
+    "state": 4,
+    "actor": 21,
+    "title": "Uma parte só",
+    "direction": "Voltar ao detalhe de um único passo com a expressão de dúvida.",
+    "word": 588,
+    "speech": "Em outras, passava quase todo o tempo tentando entender uma única parte."
+  },
+  {
+    "start": 7405,
+    "kind": "hero",
+    "state": 1,
+    "actor": 23,
+    "title": "Um dia complicado",
+    "direction": "Voltar ao relógio de pulso no trabalho.",
+    "word": 600,
+    "speech": "Então veio um dia complicado."
+  },
+  {
+    "start": 7487,
+    "kind": "hero",
+    "state": 0,
+    "actor": 11,
+    "title": "Hora extra",
+    "direction": "Trocar para a mesa carregada e o relógio na parede.",
+    "word": 605,
+    "speech": "O trabalho se estendeu."
+  },
+  {
+    "start": 7531,
+    "kind": "hero",
+    "state": 1,
+    "actor": 15,
+    "title": "Na volta para casa",
+    "direction": "Mostrar Lucas em pé no transporte com a mão na alça.",
+    "word": 609,
+    "speech": "O transporte demorou."
+  },
+  {
+    "start": 7575,
+    "kind": "hero",
+    "state": 0,
+    "actor": 24,
+    "title": "Enfim, em casa",
+    "direction": "Mostrar a chegada exausta com a bolsa à porta.",
+    "word": 612,
+    "speech": "Quando chegou em casa, Lucas só queria tomar banho e dormir."
+  },
+  {
+    "start": 7715,
+    "kind": "closed",
+    "state": 0,
+    "actor": 0,
+    "title": "Naquela noite",
+    "direction": "Fechar o caderno e deixar o marcador preso à capa.",
+    "word": 623,
+    "speech": "O caderno ficou fechado."
+  },
+  {
+    "start": 7772,
+    "kind": "closed",
+    "state": 1,
+    "actor": 17,
+    "title": "O caderno na mesa",
+    "direction": "Mostrar a pausa de Lucas diante do caderno fechado.",
+    "word": 627,
+    "speech": "Na noite seguinte, ele olhou para a mesa e pensou:"
+  },
+  {
+    "start": 7894,
+    "kind": "closed",
+    "state": 1,
+    "actor": 17,
+    "title": "O caderno na mesa",
+    "direction": "Substituir a pose pela expressão de derrota.",
+    "word": 637,
+    "speech": "“Pronto. Estou fazendo tudo igual de novo.”"
+  },
+  {
+    "start": 7981,
+    "kind": "calendar",
+    "state": 3,
+    "actor": 0,
+    "title": "A sequência de sempre",
+    "direction": "Retomar o calendário como memória da interrupção.",
+    "word": 644,
+    "speech": "Conhecia bem aquela sequência."
+  },
+  {
+    "start": 8042,
+    "kind": "calendar",
+    "state": 4,
+    "actor": 0,
+    "title": "A sequência de sempre",
+    "direction": "Assinalar o começo animado.",
+    "word": 648,
+    "speech": "Começar animado."
+  },
+  {
+    "start": 8083,
+    "kind": "calendar",
+    "state": 5,
+    "actor": 0,
+    "title": "A sequência de sempre",
+    "direction": "Abrir uma lacuna depois dos dias assinalados.",
+    "word": 650,
+    "speech": "Perder um dia."
+  },
+  {
+    "start": 8120,
+    "kind": "calendar",
+    "state": 6,
+    "actor": 1,
+    "title": "A sequência de sempre",
+    "direction": "Ligar o dia vazio à expressão de vergonha.",
+    "word": 653,
+    "speech": "Sentir vergonha."
+  },
+  {
+    "start": 8163,
+    "kind": "calendar",
+    "state": 7,
+    "actor": 0,
+    "title": "Fica para segunda…",
+    "direction": "Desenhar o adiamento até a segunda-feira seguinte.",
+    "word": 655,
+    "speech": "Deixar para segunda-feira."
+  },
+  {
+    "start": 8227,
+    "kind": "closed",
+    "state": 1,
+    "actor": 0,
+    "title": "A última página",
+    "direction": "Fazer aparecer a ponta do marcador no mesmo caderno.",
+    "word": 658,
+    "speech": "Só que, dessa vez, havia uma indicação esperando por ele na última página."
+  },
+  {
+    "start": 8413,
+    "kind": "page",
+    "state": 6,
+    "actor": 0,
+    "title": "A última página",
+    "direction": "Reencontrar a indicação exatamente como foi escrita.",
+    "word": 671,
+    "speech": "“Amanhã, continuar daqui.”"
+  },
+  {
+    "start": 8494,
+    "kind": "page",
+    "state": 7,
+    "actor": 30,
+    "title": "Continuar daqui",
+    "direction": "Apontar para a próxima linha depois da marca.",
+    "word": 674,
+    "speech": "Lucas abriu o material naquele ponto."
+  },
+  {
+    "start": 8560,
+    "kind": "exercise",
+    "state": 5,
+    "actor": 20,
+    "title": "Só mais uma linha",
+    "direction": "Acrescentar apenas uma linha escrita.",
+    "word": 680,
+    "speech": "Estudou menos do que tinha planejado."
+  },
+  {
+    "start": 8628,
+    "kind": "calendar",
+    "state": 8,
+    "actor": 0,
+    "title": "Retomada",
+    "direction": "Marcar a primeira noite depois do intervalo, deixando a lacuna visível.",
+    "word": 686,
+    "speech": "Mas conseguiu retomar."
+  },
+  {
+    "start": 8690,
+    "kind": "calendar",
+    "state": 9,
+    "actor": 0,
+    "title": "O dia perdido ficou ali",
+    "direction": "Realçar o dia vazio entre os dias de estudo.",
+    "word": 689,
+    "speech": "O dia perdido continuou existindo."
+  },
+  {
+    "start": 8761,
+    "kind": "calendar",
+    "state": 10,
+    "actor": 0,
+    "title": "A tentativa continua",
+    "direction": "Prolongar a sequência após a lacuna.",
+    "word": 694,
+    "speech": "Ele apenas deixou de transformar aquele dia no fim da tentativa."
+  },
+  {
+    "start": 8879,
+    "kind": "post",
+    "state": 7,
+    "actor": 9,
+    "title": "Semanas depois",
+    "direction": "Reencontrar as mesmas publicações no telefone de Lucas.",
+    "word": 705,
+    "speech": "Algumas semanas depois, Lucas ainda via pessoas conquistando coisas que ele queria."
+  },
+  {
+    "start": 9022,
+    "kind": "hero",
+    "state": 1,
+    "actor": 9,
+    "title": "Ainda incomoda",
+    "direction": "Dar espaço à expressão desconfortável ao olhar a tela.",
+    "word": 717,
+    "speech": "Ainda sentia inveja em certos momentos."
+  },
+  {
+    "start": 9101,
+    "kind": "calendar",
+    "state": 2,
+    "actor": 29,
+    "title": "Um ritmo mais lento",
+    "direction": "Contrapor a sensação de demora a pequenas marcas de estudo.",
+    "word": 723,
+    "speech": "Ainda tinha dias em que parecia estar andando devagar."
+  },
+  {
+    "start": 9194,
+    "kind": "compare",
+    "state": 0,
+    "actor": 0,
+    "title": "Como medir agora?",
+    "direction": "Abrir uma página antiga e uma recente para confronto.",
+    "word": 732,
+    "speech": "Mas começou a fazer perguntas mais específicas."
+  },
+  {
+    "start": 9283,
+    "kind": "compare",
+    "state": 1,
+    "actor": 0,
+    "title": "Antes e agora",
+    "direction": "Opor a tentativa incompleta à solução.",
+    "word": 739,
+    "speech": "“Consigo resolver algo que antes não conseguia?”"
+  },
+  {
+    "start": 9376,
+    "kind": "compare",
+    "state": 2,
+    "actor": 0,
+    "title": "Antes e agora",
+    "direction": "Destacar a distribuição que agora consegue explicar.",
+    "word": 746,
+    "speech": "“Entendo melhor esse assunto?”"
+  },
+  {
+    "start": 9439,
+    "kind": "compare",
+    "state": 3,
+    "actor": 0,
+    "title": "Última tarefa concluída",
+    "direction": "Marcar o exercício efetivamente concluído.",
+    "word": 750,
+    "speech": "“Qual foi a última coisa que terminei?”"
+  },
+  {
+    "start": 9510,
+    "kind": "compare",
+    "state": 3,
+    "actor": 31,
+    "title": "Respostas no caderno",
+    "direction": "Aproximar o gesto de folhear das duas evidências.",
+    "word": 757,
+    "speech": "Essas perguntas tinham respostas que ele conseguia verificar."
+  },
+  {
+    "start": 9609,
+    "kind": "compare",
+    "state": 1,
+    "actor": 0,
+    "title": "Primeiras páginas",
+    "direction": "Justapor a dúvida antiga à resposta da página atual.",
+    "word": 765,
+    "speech": "Ao voltar às primeiras páginas, encontrou dúvidas que agora pareciam simples."
+  },
+  {
+    "start": 9751,
+    "kind": "compare",
+    "state": 2,
+    "actor": 0,
+    "title": "Um erro conhecido",
+    "direction": "Ligar o termo errado à correção correspondente.",
+    "word": 776,
+    "speech": "Encontrou erros que tinha aprendido a reconhecer."
+  },
+  {
+    "start": 9839,
+    "kind": "compare",
+    "state": 4,
+    "actor": 0,
+    "title": "Ainda em aberto",
+    "direction": "Revelar uma pergunta ainda pendente no lado recente.",
+    "word": 783,
+    "speech": "Também encontrou assuntos que continuavam difíceis."
+  },
+  {
+    "start": 9926,
+    "kind": "compare",
+    "state": 5,
+    "actor": 0,
+    "title": "As duas coisas",
+    "direction": "Deixar solução e dúvida pendente juntas e legíveis.",
+    "word": 789,
+    "speech": "O caderno mostrava as duas coisas."
+  },
+  {
+    "start": 9998,
+    "kind": "page",
+    "state": 8,
+    "actor": 30,
+    "title": "Próximo passo",
+    "direction": "Transformar a dúvida pendente numa indicação para estudar.",
+    "word": 795,
+    "speech": "E isso ajudava a escolher o próximo passo."
+  },
+  {
+    "start": 10090,
+    "kind": "post",
+    "state": 8,
+    "actor": 9,
+    "title": "O que os outros publicam",
+    "direction": "Começar o contraste retomando as fotos.",
+    "word": 803,
+    "speech": "A vida dos outros continuava acontecendo."
+  },
+  {
+    "start": 10176,
+    "kind": "compare",
+    "state": 5,
+    "actor": 31,
+    "title": "Mudanças na vida de Lucas",
+    "direction": "Cortar das fotos para as evidências da própria página.",
+    "word": 809,
+    "speech": "Lucas começou a enxergar melhor o que estava acontecendo na própria."
+  },
+  {
+    "start": 10304,
+    "kind": "room",
+    "state": 3,
+    "actor": 0,
+    "title": "Meses depois",
+    "direction": "Repetir o mesmo quarto e os mesmos objetos.",
+    "word": 820,
+    "speech": "Meses depois, o quarto ainda era o mesmo."
+  },
+  {
+    "start": 10403,
+    "kind": "room",
+    "state": 4,
+    "actor": 0,
+    "title": "O mesmo despertador",
+    "direction": "Tocar o despertador que já estava no criado-mudo.",
+    "word": 828,
+    "speech": "O despertador continuava tocando cedo."
+  },
+  {
+    "start": 10477,
+    "kind": "hero",
+    "state": 0,
+    "actor": 23,
+    "title": "Expediente",
+    "direction": "Retomar o trabalho no computador.",
+    "word": 833,
+    "speech": "Lucas ainda precisava trabalhar,"
+  },
+  {
+    "start": 10536,
+    "kind": "ledger",
+    "state": 2,
+    "actor": 0,
+    "title": "Contas do mês",
+    "direction": "Mostrar os comprovantes e o tempo a reservar.",
+    "word": 837,
+    "speech": "pagar suas contas e decidir o que cabia no tempo que tinha."
+  },
+  {
+    "start": 10651,
+    "kind": "browser",
+    "state": 12,
+    "actor": 0,
+    "title": "Parte do curso concluída",
+    "direction": "Marcar a aula concluída no mesmo computador.",
+    "word": 849,
+    "speech": "Mas já havia terminado uma parte do curso."
+  },
+  {
+    "start": 10731,
+    "kind": "exercise",
+    "state": 6,
+    "actor": 20,
+    "title": "Uma tarefa com autonomia",
+    "direction": "Mostrar a tarefa resolvida associada à pose que a executa.",
+    "word": 857,
+    "speech": "Conseguia fazer tarefas que antes exigiam ajuda."
+  },
+  {
+    "start": 10817,
+    "kind": "portfolio",
+    "state": 1,
+    "actor": 0,
+    "title": "Material para mostrar",
+    "direction": "Reunir o exercício e a explicação numa pasta de trabalhos.",
+    "word": 864,
+    "speech": "E tinha material suficiente para mostrar o que estava aprendendo."
+  },
+  {
+    "start": 10934,
+    "kind": "portfolio",
+    "state": 2,
+    "actor": 0,
+    "title": "Uma coisa de cada vez",
+    "direction": "Apresentar separadamente cada resultado registrado.",
+    "word": 874,
+    "speech": "Cada uma dessas coisas parecia pequena quando acontecia."
+  },
+  {
+    "start": 11048,
+    "kind": "portfolio",
+    "state": 3,
+    "actor": 0,
+    "title": "Juntas, uma mudança",
+    "direction": "Abrir em leque as páginas concluídas.",
+    "word": 882,
+    "speech": "Juntas, começavam a representar uma mudança."
+  },
+  {
+    "start": 11146,
+    "kind": "message",
+    "state": 0,
+    "actor": 32,
+    "title": "Outra notificação",
+    "direction": "Mostrar Lucas estudando quando o telefone chama.",
+    "word": 888,
+    "speech": "Naquela noite, o celular vibrou enquanto ele estudava."
+  },
+  {
+    "start": 11252,
+    "kind": "post",
+    "state": 5,
+    "actor": 8,
+    "title": "Uma conquista",
+    "direction": "Reabrir o post de uma conquista junto do aparelho na mão.",
+    "word": 896,
+    "speech": "Lucas olhou para a tela. Uma pessoa que conhecia tinha publicado uma conquista."
+  },
+  {
+    "start": 11403,
+    "kind": "post",
+    "state": 5,
+    "actor": 8,
+    "title": "Uma conquista",
+    "direction": "Manter a foto durante a leitura.",
+    "word": 909,
+    "speech": "Ele viu a foto,"
+  },
+  {
+    "start": 11448,
+    "kind": "message",
+    "state": 2,
+    "actor": 8,
+    "title": "Uma resposta",
+    "direction": "Enviar um cumprimento curto no campo de resposta.",
+    "word": 913,
+    "speech": "deixou uma mensagem"
+  },
+  {
+    "start": 11480,
+    "kind": "hero",
+    "state": 0,
+    "actor": 16,
+    "title": "De volta à mesa",
+    "direction": "Retomar a pose em que o telefone é devolvido à mesa.",
+    "word": 916,
+    "speech": "e colocou o aparelho de volta na mesa."
+  },
+  {
+    "start": 11567,
+    "kind": "page",
+    "state": 7,
+    "actor": 30,
+    "title": "A linha marcada",
+    "direction": "Voltar ao marcador e à linha concreta.",
+    "word": 924,
+    "speech": "Depois, procurou a linha em que tinha parado."
+  },
+  {
+    "start": 11640,
+    "kind": "goals",
+    "state": 6,
+    "actor": 0,
+    "title": "Ainda há outros planos",
+    "direction": "Retomar o conjunto de metas.",
+    "word": 932,
+    "speech": "Ainda existia muita coisa que queria alcançar."
+  },
+  {
+    "start": 11759,
+    "kind": "exercise",
+    "state": 5,
+    "actor": 20,
+    "title": "Uma tarefa agora",
+    "direction": "Recortar uma única tarefa possível para esta noite.",
+    "word": 939,
+    "speech": "Por enquanto, havia uma tarefa que podia terminar."
+  },
+  {
+    "start": 11872,
+    "kind": "page",
+    "state": 2,
+    "actor": 0,
+    "title": "A primeira pergunta",
+    "direction": "Voltar à primeira pergunta escrita de Lucas.",
+    "word": 947,
+    "speech": "Talvez você também esteja tentando descobrir por onde começar."
+  },
+  {
+    "start": 11983,
+    "kind": "hero",
+    "state": 0,
+    "actor": 4,
+    "title": "O que cabe hoje?",
+    "direction": "Ligar a escolha ao resultado sob a caneta.",
+    "word": 956,
+    "speech": "Escolha algo que caiba no seu dia e que deixe um resultado visível."
+  },
+  {
+    "start": 12106,
+    "kind": "portfolio",
+    "state": 4,
+    "actor": 0,
+    "title": "Um resultado visível",
+    "direction": "Mostrar a folha de exercício resolvido.",
+    "word": 969,
+    "speech": "Um exercício resolvido."
+  },
+  {
+    "start": 12150,
+    "kind": "portfolio",
+    "state": 5,
+    "actor": 0,
+    "title": "Um resultado visível",
+    "direction": "Substituir o exercício por uma página escrita.",
+    "word": 972,
+    "speech": "Uma página escrita."
+  },
+  {
+    "start": 12196,
+    "kind": "portfolio",
+    "state": 6,
+    "actor": 0,
+    "title": "Um resultado visível",
+    "direction": "Mostrar um esboço de projeto com uma etapa marcada.",
+    "word": 975,
+    "speech": "Uma etapa de um projeto."
+  },
+  {
+    "start": 12248,
+    "kind": "page",
+    "state": 5,
+    "actor": 0,
+    "title": "Antes de fechar",
+    "direction": "Abrir uma linha para registrar o próximo passo.",
+    "word": 980,
+    "speech": "Ao terminar, registre o próximo passo."
+  },
+  {
+    "start": 12336,
+    "kind": "page",
+    "state": 8,
+    "actor": 0,
+    "title": "Para quando voltar",
+    "direction": "Deixar o próximo passo escrito e marcado.",
+    "word": 986,
+    "speech": "Deixe uma indicação clara para quando voltar."
+  },
+  {
+    "start": 12416,
+    "kind": "page",
+    "state": 0,
+    "actor": 29,
+    "title": "A primeira página",
+    "direction": "Reencontrar o papel do início da história.",
+    "word": 993,
+    "speech": "Lucas começou com uma pergunta que parecia grande demais:"
+  },
+  {
+    "start": 12521,
+    "kind": "page",
+    "state": 2,
+    "actor": 0,
+    "title": "A primeira página",
+    "direction": "Reescrever a pergunta inicial na mesma linha.",
+    "word": 1002,
+    "speech": "“Por onde eu começo?”"
+  },
+  {
+    "start": 12570,
+    "kind": "exercise",
+    "state": 6,
+    "actor": 4,
+    "title": "A primeira coisa feita",
+    "direction": "Trocar a pergunta abstrata por um resultado concreto de Lucas.",
+    "word": 1006,
+    "speech": "A resposta foi aparecendo enquanto ele fazia a primeira coisa."
+  },
+  {
+    "start": 12685,
+    "kind": "ending",
+    "state": 0,
+    "actor": 0,
+    "title": "E para você?",
+    "direction": "Deixar uma primeira linha livre para a resposta do espectador.",
+    "word": 1016,
+    "speech": "Qual seria essa primeira coisa para você?"
+  }
+]

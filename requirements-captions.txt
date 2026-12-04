@@ -1,0 +1,3 @@
+# Optional CPU transcription. Download models only for an authorized production.
+faster-whisper>=1.1,<2
+openai-whisper

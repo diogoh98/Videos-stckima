@@ -1,0 +1,21 @@
+{
+  "name": "lucas-acabamento-v03",
+  "version": "3.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "node render.cjs",
+    "render:editado": "remotion render src/index.ts LucasCompleto Lucas_mix_editada.mp4 --is-production=false"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.541",
+    "@remotion/media": "4.0.541",
+    "remotion": "4.0.541",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,9 @@
+test_cleanup_refuses_outside_staging (test_archive.RecoveryTests.test_cleanup_refuses_outside_staging) ... ok
+test_refuses_archive_inside_project (test_archive.RecoveryTests.test_refuses_archive_inside_project) ... ok
+test_rejects_path_traversal (test_archive.RecoveryTests.test_rejects_path_traversal) ... ok
+test_roundtrip_excludes_credentials_and_dependencies (test_archive.RecoveryTests.test_roundtrip_excludes_credentials_and_dependencies) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.089s
+
+OK

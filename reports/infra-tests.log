@@ -1,0 +1,11 @@
+test_cache_content_and_parameters_invalidate_and_never_overwrite (test_avflow.LocalFlowTests.test_cache_content_and_parameters_invalidate_and_never_overwrite) ... ok
+test_checkpoint_hash_changes_with_source (test_avflow.LocalFlowTests.test_checkpoint_hash_changes_with_source) ... ok
+test_components_preserve_inputs_and_timing (test_avflow.LocalFlowTests.test_components_preserve_inputs_and_timing) ... ok
+test_corruption_is_detected (test_avflow.LocalFlowTests.test_corruption_is_detected) ... ok
+test_incomplete_timeline_and_missing_assets (test_avflow.LocalFlowTests.test_incomplete_timeline_and_missing_assets) ... ok
+test_index_updates_and_reports_missing (test_avflow.LocalFlowTests.test_index_updates_and_reports_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.826s
+
+OK

@@ -1,0 +1,11 @@
+Atue como meu agente editor audiovisual no ambiente Videos-stckima existente e no repositório conectado diogoh98/Videos-stckima. Leia AGENTS.md, docs/COMPATIBILIDADE.md e o relatório mais recente.
+
+Confirme ferramentas e restaure mídias autorizadas. Reutilize a infraestrutura e os componentes existentes. Localize a rota oficial do estilo escolhido e leia suas referências obrigatórias. Mantenha o motor do briefing.
+
+Produza cenas específicas, atuação relacionada à fala, contato físico coerente, proporções corretas e progressão visual. Preserve palavras, velocidade, pausas e identidade visual. Faça legendas por sentido e tempo real.
+
+Registre checkpoints, teste trechos, corrija falhas e revise a exportação real com som quando possível. Declare limites de escuta, reprodução e aprovação. Mantenha projetos editáveis e versões.
+
+Guarde as entregas no Drive confirmado, verifique os arquivos por download e hash e só então limpe a área transitória delimitada. Não use APIs pagas nem publique sem autorização.
+
+Se houver testes de migração pendentes, execute docs/TAREFA_CLOUD.md antes de declarar a infraestrutura pronta para substituir a produção local.
