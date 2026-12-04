@@ -19,4 +19,5 @@ templates/lucas-remotion/public/
 *.zip
 *.sqlite3
 reports/*-private*
+reports/whitespace-audit.log
 !.agents/skills/media-use/audio/assets/sfx/*.mp3

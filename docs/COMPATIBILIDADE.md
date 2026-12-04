@@ -28,6 +28,8 @@ AGENTS.md e o prompt de ativação preservam as instruções operacionais dispon
 
 ## Validação e alternativas
 
+O diagnóstico de whitespace encontrou espaços finais e terminações CRLF nas fontes herdadas. Esses bytes foram preservados para manter a correspondência dos hashes e evitar alterações nas skills. A sintaxe dos scripts novos foi validada separadamente.
+
 reports/local-validation.json registra somente os testes realmente executados nesta sessão Windows. Os cinco testes na nuvem permanecem pendentes. Setup, hashes e medições não demonstram equivalência de atuação ou revisão audiovisual.
 
 Se o ambiente impedir navegador ou renders longos, registre o erro real. O mesmo setup pode ser testado num Codespace deste repositório, após conferir a franquia gratuita disponível. Actions também pode executar os comandos, mas pode consumir a franquia da conta. Nenhum Codespace ou workflow automático foi criado.
