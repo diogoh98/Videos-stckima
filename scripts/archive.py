@@ -2,7 +2,10 @@
 import argparse,hashlib,json,os,shutil,subprocess,tempfile,zipfile,uuid
 from pathlib import Path
 def digest(p):
- with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+ h=hashlib.sha256()
+ with p.open('rb') as f:
+  for chunk in iter(lambda:f.read(1024*1024),b''):h.update(chunk)
+ return h.hexdigest()
 def call(*argv):subprocess.run(argv,check=True,stdout=subprocess.DEVNULL)
 def pack(project,out):
  project=project.resolve(strict=True);out=out.resolve()

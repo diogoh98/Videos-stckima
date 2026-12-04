@@ -24,4 +24,4 @@ Use python scripts/archive.py clean CAMINHO_RECIBO --staging AREA_EXPORTACAO par
 
 Para recuperar, baixe o objeto indicado no recibo e execute python scripts/archive.py restore projeto.zip DESTINO_NOVO. Abra o projeto restaurado e renderize um trecho antes de aprovar o Teste 5.
 
-O pacote Lucas_Projeto_Remotion_v03.zip está identificado por hash em manifests/lucas-assets.json. Ele contém a gravação e as artes mantidas fora do Git. Transfira-o somente para o destino confirmado. O restore também aceita um arquivo ZIP de diretório exportado, com a opção --external-zip descrita em NOVOS_PROJETOS.md.
+O pacote Lucas_Projeto_Remotion_v03.zip está identificado por hash em manifests/lucas-assets.json. Ele contém a gravação e as artes mantidas fora do Git. Transfira-o somente para o destino confirmado. Para esse pacote herdado, use scripts/restore-lucas.py conforme NOVOS_PROJETOS.md.
