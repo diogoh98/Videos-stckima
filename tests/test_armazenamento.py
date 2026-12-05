@@ -18,9 +18,11 @@ class StorageTests(unittest.TestCase):
   with tempfile.TemporaryDirectory() as d:
    p=Path(d);(p/'project.json').write_text('{}');tmp=p/'.av-tmp';tmp.mkdir();(tmp/'.audiovisual-temporary').write_text('');(tmp/'frame').write_text('x')
    (p/mod.RECEIPT).write_text(json.dumps({'remote':'drive:project','files':mod.hashes(p)}))
-   with patch.object(mod,'check',side_effect=RuntimeError('transferencia nao verificada')),patch('sys.argv',['armazenamento','cleanup',str(p),'drive:project','--yes']):
+   restored=p.parent/(p.name+'-restored');restored.mkdir();(restored/'project.json').write_text('{}')
+   with patch.object(mod,'check',side_effect=RuntimeError('transferencia nao verificada')),patch('sys.argv',['armazenamento','cleanup',str(p),'drive:project','--yes','--restored',str(restored)]):
     with self.assertRaises(RuntimeError):mod.main()
    self.assertTrue((tmp/'frame').exists())
-   with patch.object(mod,'check'),patch('sys.argv',['armazenamento','cleanup',str(p),'drive:project','--yes']):mod.main()
+   with patch.object(mod,'check'),patch('sys.argv',['armazenamento','cleanup',str(p),'drive:project','--yes','--restored',str(restored)]):mod.main()
    self.assertFalse(tmp.exists());self.assertTrue((p/'project.json').exists())
 if __name__=='__main__':unittest.main()
+
