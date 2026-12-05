@@ -6,9 +6,10 @@ skill=Path(os.environ.get('STICKMAN_SKILL',ROOT/'.agents/skills/directing-stickm
 start=time.monotonic(); tools={}
 for name in ('node','npm','python3','ffmpeg','ffprobe','chromium','chromium-browser','rclone'):
  path=shutil.which(name); tools[name]={'path':path,'available':bool(path)}
-report={'platform':platform.platform(),'tools':tools,'skill_present':(skill/'SKILL.md').is_file(),'skill_runtime_present':(skill/'node_modules').is_dir(),'remotion_present':(ROOT/'node_modules/remotion').exists(),'pillow':False,'elapsed_seconds':round(time.monotonic()-start,3),'cloud_execution':bool(os.environ.get('CODEX_CLOUD')),'review':'not_performed'}
+report={'platform':platform.platform(),'tools':tools,'skill_present':(skill/'SKILL.md').is_file(),'skill_runtime_present':(skill/'node_modules').is_dir(),'remotion_present':(ROOT/'node_modules/remotion').exists(),'pillow':False,'elapsed_seconds':round(time.monotonic()-start,3),'cloud_indicator':'environment_variable_present' if os.environ.get('CODEX_CLOUD') else 'unknown','review':'not_performed'}
 try:
  import PIL
  report['pillow']=True;report['pillow_version']=PIL.__version__
 except ImportError:pass
 print(json.dumps(report,ensure_ascii=False,indent=2))
+
