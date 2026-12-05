@@ -13,10 +13,10 @@
 
 ## Restauração do snapshot
 
-O snapshot completo local tem SHA-256 `49c55a8592e80ba97407ac7a45f983416321c5fd640367a41c6be01c303342f6` e foi dividido em duas partes para transferência. Após confirmar que as duas partes e o manifesto estão no Drive, autentique o acesso, baixe os três arquivos juntos para uma pasta temporária e execute:
+O snapshot completo local tem SHA-256 `49c55a8592e80ba97407ac7a45f983416321c5fd640367a41c6be01c303342f6` e foi dividido em sete partes de até 90 MB para transferência. Após confirmar que todas as partes e o manifesto v2 estão no Drive, autentique o acesso, baixe os oito arquivos juntos para uma pasta temporária e execute:
 
 ```sh
-python3 scripts/reunir_snapshot.py /tmp/snapshot/skill-local-20261204.zip.parts.json /tmp/skill-local.zip --sha256 49c55a8592e80ba97407ac7a45f983416321c5fd640367a41c6be01c303342f6
+python3 scripts/reunir_snapshot.py /tmp/snapshot/skill-local-20261204.zip.v2.parts.json /tmp/skill-local.zip --sha256 49c55a8592e80ba97407ac7a45f983416321c5fd640367a41c6be01c303342f6
 STICKMAN_SNAPSHOT_ZIP=/tmp/skill-local.zip bash scripts/setup.sh
 ```
 
