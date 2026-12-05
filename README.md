@@ -22,6 +22,7 @@ python3 scripts/armazenamento.py backup projects/meu-video drive:Videos-Codex/me
 python3 scripts/armazenamento.py verify projects/meu-video drive:Videos-Codex/meu-video
 ```
 
-`backup` faz cópia e conferência por download; registra hashes locais e só emite recibo após confirmação. `verify` repete a comparação remota. `cleanup ... --yes` confere novamente o backup e remove **apenas** `projects/meu-video/.av-tmp` quando nela existir o marcador `.audiovisual-temporary`; nunca apaga o projeto. Não armazene fonte única em `.av-tmp`. Teste a recuperação completa antes de descartar arquivos insubstituíveis; o script não pode garantir que mídia, licenças ou dependências foram todas incluídas na pasta.
+`backup` faz cópia imutável e conferência por download; registra hashes locais e só emite recibo após confirmação. `verify` repete a comparação remota. Restaure os arquivos em outra pasta usando `rclone copy` e só então execute `cleanup projects/meu-video drive:Videos-Codex/meu-video --restored /caminho/copia-restaurada --yes`. A limpeza confirma novamente o Drive, compara os hashes da cópia recuperada e remove **apenas** `projects/meu-video/.av-tmp` quando nela existir o marcador `.audiovisual-temporary`; nunca apaga o projeto. Não armazene fonte única em `.av-tmp`. O script não pode garantir que mídia, licenças ou dependências foram todas incluídas na pasta: confira o projeto editável antes de descartar qualquer fonte insubstituível.
 
 Os testes, resultados e pendências estão em `docs/COMPATIBILIDADE.md` e `docs/TESTES-CLOUD.md`. Credenciais, dados de clientes, ativos sem direito e vídeos pesados nunca devem entrar no Git.
+
