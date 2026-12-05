@@ -6,6 +6,7 @@ infra/data/
 projects/
 renders/
 cache/
+.cache/
 *.mp4
 *.mov
 *.wav

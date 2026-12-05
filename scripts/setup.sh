@@ -3,6 +3,11 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 SKILL="$ROOT/.agents/skills/directing-stickman-videos"
 COMMIT=c39778a8cb77a30fe83b57db23711d1ba4850ab8
+# Keep npm's cache in the project when the caller has not chosen one. Cloud
+# home directories can be read-only; npm_config_cache remains overridable.
+if [[ -z "${npm_config_cache:-}" && -z "${NPM_CONFIG_CACHE:-}" ]]; then
+  export npm_config_cache="$ROOT/.cache/npm"
+fi
 if [[ "${1:-}" == --system ]]; then
   command -v apt-get >/dev/null || { echo 'apt-get indisponível; instale os pacotes manualmente.' >&2; exit 1; }
   sudo apt-get update
