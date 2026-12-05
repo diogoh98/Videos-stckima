@@ -1,0 +1,1 @@
+A instalação executa scripts/setup.sh e baixa a skill oficial para esta pasta sem sobrescrever uma instalação existente. Confirme o resultado e leia seu SKILL.md e referências obrigatórias antes de produzir. O retrato público fixado pode não incluir as modificações da instalação local: consulte docs/COMPATIBILIDADE.md.

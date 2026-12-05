@@ -1,0 +1,22 @@
+# Compatibilidade e auditoria
+
+- Ambiente salvo identificado: `Videos-stckima`; repositório privado `diogoh98/Videos-stckima`, branch original `main`. A listagem retornou `runnable: false` para esse ambiente. Causa não identificada. Esta sessão é Windows local, não uma máquina Cloud anexada.
+- A skill local `directing-stickman-videos` contém 1.993 arquivos e cerca de 581 MB sem `node_modules`, incluindo amostras, referências, áudio, fontes e executáveis de produção. Seu `SKILL.md` difere da revisão pública `c39778a8cb77a30fe83b57db23711d1ba4850ab8`; não se deve presumir que sejam equivalentes. Snapshot local criado com manifesto SHA-256 por arquivo, sem dependências instaladas. O pacote não inclui outras skills ou projetos do usuário.
+- A pasta do Drive **Codex Audiovisual - Migração e Projetos** foi criada para backups. Consulte o status real de envio dos volumes no relatório de entrega; a criação da pasta por si só não garante transferência nem recuperabilidade.
+- Componentes locais `avflow.py`, `components.*`, `profiles.json`, `composicao_espacial.py` e testes foram copiados. No `avflow.py`, `STICKMAN_SKILL` prevalece sobre o caminho relativo à raiz deste repositório. Renderizador baseado no `painter` oficial foi adaptado para caminho configurável; compatibilidade Linux integral não foi verificada.
+- Dependências identificadas: Node >=20, npm, Python 3, Pillow, FFmpeg/FFprobe, `@napi-rs/canvas`, `sharp` (lock da skill), Remotion/React/Chromium para projetos que os utilizarem. Instalação depende de rede, pacotes nativos e privilégios adequados. Voz, transcrição, geradores de imagens, licenças e ferramentas adicionais dependem da rota e disponibilidade efetiva; não são garantidos pelo setup.
+- Outras skills locais relevantes incluem `remotion-*`, `huashu-motion` e `headroom`, além das skills de vídeo disponíveis na instalação do usuário. Não foram todas migradas; obtenha-as de suas fontes autorizadas ou disponibilize snapshots específicos. A instalação do pacote Remotion não instala automaticamente as instruções dessas skills.
+- Projetos anteriores e suas artes, narrações e trilhas não foram automaticamente enviados ao GitHub ou ao Drive. As composições corrigidas precisam ser embaladas e transferidas preservando direitos, licenças e arquivos editáveis. A revisão contínua e escuta dos sete Shorts anteriores permaneciam pendentes; os ajustes técnicos não provam aprovação criativa.
+- O prompt oculto do sistema e credenciais não podem ser exportados. `AGENTS.md` registra apenas instruções de trabalho autorizadas pelo usuário; instruções de plataforma continuam subordinadas ao ambiente em que a tarefa for executada.
+- Windows local: 12 testes unitários passaram; render técnico de 10 s foi executado e decodificado, em 0,678 s de processamento medido, com 118.817 bytes. Não é teste do Code Engine B nem revisão em tempo real. Testes Cloud, B4 completo, seis minutos, restauração real no Cloud e backup rclone/limpeza real ainda pendentes.
+
+## Restauração do snapshot
+
+O snapshot completo local tem SHA-256 `49c55a8592e80ba97407ac7a45f983416321c5fd640367a41c6be01c303342f6` e foi dividido em duas partes para transferência. Após confirmar que as duas partes e o manifesto estão no Drive, autentique o acesso, baixe os três arquivos juntos para uma pasta temporária e execute:
+
+```sh
+python3 scripts/reunir_snapshot.py /tmp/snapshot/skill-local-20261204.zip.parts.json /tmp/skill-local.zip --sha256 49c55a8592e80ba97407ac7a45f983416321c5fd640367a41c6be01c303342f6
+STICKMAN_SNAPSHOT_ZIP=/tmp/skill-local.zip bash scripts/setup.sh
+```
+
+O manifesto identifica as partes por nome; `reunir_snapshot.py` verifica cada SHA-256 e o do arquivo completo. O instalador verifica individualmente os arquivos extraídos e recusa sobrescrever uma skill preexistente. Os hashes não substituem o teste de restauração e de funcionamento no Linux.

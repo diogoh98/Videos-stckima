@@ -1,0 +1,16 @@
+.env
+.venv/
+node_modules/
+.agents/skills/directing-stickman-videos/
+infra/data/
+projects/
+renders/
+cache/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.zip
+__pycache__/
+*.pyc

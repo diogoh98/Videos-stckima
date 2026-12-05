@@ -1,0 +1,7 @@
+{
+  "default": {"language":"pt-BR","engine":"B","ratios":["16:9","9:16","1:1"],"fps":30,"voice":"provided_or_authorized","music":"licensed_below_voice","sfx":true,"subtitles":true,"script":"preserve","require_official_style_workflow":true},
+  "youtube_horizontal": {"ratio":"16:9","width":1920,"height":1080,"fps":30,"composition":"native","caption_position":"style_defined"},
+  "shorts_vertical": {"ratio":"9:16","width":1080,"height":1920,"fps":30,"composition":"native","caption_position":"style_and_platform_safe_area"},
+  "feed_square": {"ratio":"1:1","width":1080,"height":1080,"fps":30,"composition":"native","note":"Verificar suporte do estilo e do renderizador oficial antes do uso."},
+  "stickman_b4": {"style":"B4","engine":"B","workflow":"official","opening":"b4-hook-v1_when_applicable","picture_review":"independent_required","typography_review":"independent_required","audio_review":"actual_playback_required","music":"licensed_below_voice"}
+}

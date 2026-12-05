@@ -1,0 +1,12 @@
+{
+  "schema":1,
+  "purpose":"Índice de componentes e recursos oficiais; não é substituto de criação ou revisão.",
+  "components":[
+    {"id":"official_b4_opening","category":"composition","path":"scripts/b4-opening.mjs","scope":"B4","contract":"references/b4-opening-direction.md"},
+    {"id":"official_interpolation","category":"animation","path":"scripts/b3-graphics.mjs","scope":"B1-B4","contract":"references/autopilot-runtime.md"},
+    {"id":"official_captions","category":"subtitles","path":"scripts/align_captions.py","scope":"when compatible","contract":"references/autopilot-production-qa.md"},
+    {"id":"official_audio","category":"sound","path":"scripts/b4-runtime.mjs","scope":"B4","contract":"references/b4-audio-direction.md"},
+    {"id":"official_scene_cache","category":"incremental_render","path":"scripts/autopilot-render.mjs","scope":"B1-B4","contract":"references/autopilot-runtime.md"},
+    {"id":"cut","category":"transition","scope":"style-dependent","parameters":{},"contract":"Use when narratively appropriate; no effect bypasses style or review."}
+  ]
+}
