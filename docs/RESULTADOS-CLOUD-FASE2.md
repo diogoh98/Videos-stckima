@@ -13,3 +13,9 @@ O Remotion 4.0.534 carregou a composição `TesteCloud`, gerou o bundle, usou Ch
 O esbuild 0.28.1, MIT, integra `@remotion/bundler`; pacote `@esbuild/linux-x64` estava instalado. `esbuild.transform` e o bundle passaram sem aprovar postinstall. Isso não garante outras plataformas. `scripts/setup.sh` usa cache `.cache/npm` gravável por padrão, respeitando override explícito. `bash -n`, `git diff --check` e 12 testes unitários passaram.
 
 Pendências: resolver duração e correção científica do áudio, gerar as artes próprias e estados animados necessários ao B4, sincronizar legendas, obter música e efeitos com licenças verificadas, renderizar e revisar o vídeo de fato, transferir o projeto completo e reconstruí-lo a partir da cópia recuperada. Tempos de geração de assets, pico de recursos, tamanho final e transferência do projeto não foram medidos; não são estimativas de produção. Não há Short aprovado nem comprovação de viabilidade regular ainda.
+
+## Continuação da fase 2
+
+O usuário autorizou cortar “Objetos deixariam de cair” e a frase final, preservando o original. A versão editada tem 36,940 s, mantém taxa e pitch, e SHA-256 `42aac69bb7c3a2b61af1508262833aee4d1ec7fd5345bfe17ae3a93d2dcb4e13`. Há legendas geradas automaticamente e não conferidas por escuta. A música candidata `Classic Horror 1`, Kevin MacLeod, tem CC BY 4.0 e créditos na biblioteca; sua adequação e mixagem ainda não foram ouvidas.
+
+Após autorização explícita do usuário, o conector salvou original, edição e transcrição na pasta do projeto: https://drive.google.com/drive/folders/1VxZJUmCQ2zkw4G7nx7eUYYVKOtaMjjNE . A revisão automática tinha rejeitado os primeiros envios por tratar áudio e transcrição como sensíveis; a nova tentativa, após autorização explícita, concluiu. A recuperação completa e reconstrução do projeto não foram executadas.
